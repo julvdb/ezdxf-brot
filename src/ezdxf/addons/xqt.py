@@ -41,7 +41,6 @@ if TRY_PYSIDE6:
         )
 
         PYSIDE6 = True
-        print("using Qt binding: PySide6")
     except ImportError:
         pass
 
@@ -78,7 +77,6 @@ if TRY_PYQT5 and not PYSIDE6:
         )
 
         PYQT5 = True
-        print("using Qt binding: PyQt5")
     except ImportError:
         pass
 
